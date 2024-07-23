@@ -14,3 +14,5 @@
 <img width="726" alt="Screenshot 2024-07-23 at 10 03 12 AM" src="https://github.com/user-attachments/assets/eef588ee-10ca-4da4-9f17-c744452abe9f">
 
 ## COPY and PASTE PKHeX.app to your desktop.
+
+We will work out of the copy on the desktop from this point forward. This allows us to preserve a clean copy of the empty wrapper in the event we need to start back over.
