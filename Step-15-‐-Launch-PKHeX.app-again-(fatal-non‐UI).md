@@ -8,7 +8,7 @@ We will need to get back and open Wineskin.app inside the PKHeX.app
 * Open wineskin.app
 
 
-Once Winskin is open, lets head over the to "Tools" tab and select "Config Utility"
+Once Winskin is open, lets head over to the "Tools" tab and select "Config Utility"
 
 <img width="738" alt="Screenshot 2024-07-23 at 2 41 34 AM" src="https://github.com/user-attachments/assets/1f6a095e-42c0-4aa8-8efe-3a595b285951">
 
