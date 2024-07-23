@@ -6,10 +6,14 @@
 
 * Find the PKHeX folder we placed on the desktop in step 2 and press "Choose"
 
-* One the Executable Page, choose the .net runtime.exe
+<img width="825" alt="installer page" src="https://github.com/user-attachments/assets/d1fbf409-8420-4632-8c43-14fd4011f2fb">
+
+* On the Executable Page, choose the .net runtime.exe
+
+<img width="614" alt="choose exe" src="https://github.com/user-attachments/assets/1c401b45-3170-49c6-88ed-6d7702ef076d">
 
 * Press "OK"
 
 * Exit Wineskin Advanced
 
-<img width="825" alt="installer page" src="https://github.com/user-attachments/assets/d1fbf409-8420-4632-8c43-14fd4011f2fb">
+
