@@ -16,3 +16,5 @@
 ## COPY and PASTE PKHeX.app to your desktop.
 
 We will work out of the copy on the desktop from this point forward. This allows us to preserve a clean copy of the empty wrapper in the event we need to start back over.
+
+### WHAT EVER YOU DO, DO NOT OPEN PKHEX.APP or its desktop copy AT THIS TIME. 
