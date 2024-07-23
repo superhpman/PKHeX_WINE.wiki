@@ -5,3 +5,6 @@ The folder tree should be somewhat familiar, if old looking.
 The Z: drive is your Macintosh HDD. To navigate to your mac user profile you’ll want to  
 
 My Computer –> Z: -> Users - > “username”
+
+
+<img width="876" alt="Screenshot 2024-07-23 at 11 11 01 AM" src="https://github.com/user-attachments/assets/d31a3d5f-6668-40c4-ad15-8e3659445d8e">
