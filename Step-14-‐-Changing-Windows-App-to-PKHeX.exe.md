@@ -4,6 +4,8 @@ From Wineskin, click the "Advance" button to open up "Windskin Advance"
 
 <img width="706" alt="exit right" src="https://github.com/user-attachments/assets/3d25fcc2-1b11-45b0-acdc-6970256793f5">
 
+Now we need to find PKHeX.exe inside this folder tree
+
 * drive_c
 * Program Files
 * PKHex
