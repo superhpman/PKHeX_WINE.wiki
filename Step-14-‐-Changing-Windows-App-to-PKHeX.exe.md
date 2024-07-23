@@ -17,3 +17,5 @@ Now we need to find PKHeX.exe inside this folder tree
 It will take you back to the configuration tab but PKHeX.exe should now be selected as the Windows app
 
 <img width="705" alt="Screenshot 2024-07-23 at 10 52 14 AM" src="https://github.com/user-attachments/assets/6cade46d-69f1-4a37-9683-b212932b8a77">
+
+At this point create a copy of PKHeX.app on your desktop and put it into a safe place. Give us a good place to start over if we need to.
