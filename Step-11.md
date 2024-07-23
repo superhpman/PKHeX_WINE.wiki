@@ -1,6 +1,6 @@
 * Skipping the tools tab for now. Go back to the far left configuration tab and click the bottom left install software button.
 
-
+<img width="713" alt="pic8" src="https://github.com/user-attachments/assets/0887ba0f-a6a8-4864-8e87-b70b984e55a1">
 
 * Click "Copy a Folder Inside"
 
