@@ -17,3 +17,5 @@ softwareupdate --install-rosetta --agree-to-license
 
 Keka: https://www.keka.io/en/
 
+## Knowledge
+Passing familiarity with terminal
