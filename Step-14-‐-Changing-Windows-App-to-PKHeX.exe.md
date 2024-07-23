@@ -13,3 +13,7 @@ Now we need to find PKHeX.exe inside this folder tree
 * Choose
 
 <img width="1169" alt="choose pkhex" src="https://github.com/user-attachments/assets/a517a650-41d6-4cb1-b631-e8bf14dbfd51">
+
+It will take you back to the configuration tab but PKHeX.exe should now be selected as the Windows app
+
+<img width="705" alt="Screenshot 2024-07-23 at 10 52 14 AM" src="https://github.com/user-attachments/assets/6cade46d-69f1-4a37-9683-b212932b8a77">
