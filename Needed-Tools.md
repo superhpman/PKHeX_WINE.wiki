@@ -10,7 +10,9 @@ Wineskin: https://github.com/Gcenx/WineskinServer
 
 PKHeX (24.07.03): https://projectpokemon.org/home/files/file/1-pkhex/
 
-Rosetta 2: softwareupdate --install-rosetta --agree-to-license
+Rosetta 2: 
+
+softwareupdate --install-rosetta --agree-to-license
 
 ## Optional but highly recommended
 
