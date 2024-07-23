@@ -14,6 +14,8 @@
 
 * Press "OK"
 
+<img width="706" alt="exit right" src="https://github.com/user-attachments/assets/7671b9dc-2132-4777-8bc8-35e115e0b3ab">
+
 * Exit Wineskin Advanced
 
 
